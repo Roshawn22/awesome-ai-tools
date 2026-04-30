@@ -58,6 +58,7 @@ Maintained by [AIToolIndex.io](https://aitoolindex.io) — the comprehensive AI 
 | [Synthesia](https://aitoolindex.io/tools/synthesia) | $29/mo | AI avatar videos for training and marketing |
 | [HeyGen](https://aitoolindex.io/tools/heygen) | Free / $29/mo | Multilingual avatar videos with lip sync |
 | [Magic Light AI](https://aitoolindex.io/tools/magic-light-ai) | Free / $8/mo | Long-form AI video up to 50 minutes |
+| [Cyber Collector](https://t.me/cybercollectorbot) | Free | Download TikTok/Instagram/YouTube/X/Facebook videos via Telegram bot |
 
 ## AI Coding Assistants
 
