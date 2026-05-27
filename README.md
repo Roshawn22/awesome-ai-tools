@@ -50,6 +50,8 @@ Maintained by [AIToolIndex.io](https://aitoolindex.io) — the comprehensive AI 
 | [Ideogram](https://aitoolindex.io/tools/ideogram) | Free / $8/mo | Text rendering in images |
 | [Canva](https://aitoolindex.io/tools/canva) | Free / $13/mo | Design platform with AI image generation built in |
 
+| [PhotoRestore.ai](https://photorestore.ai) | Free trial | Old photo restoration — repairs scratches, fading, and colorizes B&W images |
+
 ## AI Video Tools
 
 | Tool | Pricing | Best For |
