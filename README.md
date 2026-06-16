@@ -49,6 +49,7 @@ Maintained by [AIToolIndex.io](https://aitoolindex.io) — the comprehensive AI 
 | [Leonardo AI](https://aitoolindex.io/tools/leonardo-ai) | Free / $12/mo | Game assets and consistent character design |
 | [Ideogram](https://aitoolindex.io/tools/ideogram) | Free / $8/mo | Text rendering in images |
 | [Canva](https://aitoolindex.io/tools/canva) | Free / $13/mo | Design platform with AI image generation built in |
+| [Seedream AI Studio](https://seedream4.video/) | Free / paid | Multi-model platform (Seedream 5.0/4.5/4.0) by ByteDance, ranked #1 in AI Image Arena, up to 10 reference images |
 
 ## AI Video Tools
 
