@@ -158,3 +158,5 @@ Found a tool that should be listed? [Submit it here](https://aitoolindex.io/subm
 ## License
 
 This list is maintained by [AIToolIndex.io](https://aitoolindex.io). Data is updated regularly. Feel free to share and link back.
+
+- [LaunchFilter](https://launchfilter.com) - Curated database of 400+ AI & SaaS launch directories with live DR, traffic, and no-badge filters.
